@@ -24,6 +24,20 @@ class Reglas(unittest.TestCase):
         self.assertEqual(self.e.acceso(a['codigo'],'organizador'),'registrado')
         self.assertEqual(self.e.acceso(a['codigo'],'organizador'),'ya registrado')
         self.assertEqual(self.e.panel('organizador')[0]['asistencia'],1)
+
+    def test_acceso_repetido_no_bloquea_otro_codigo(self):
+        sesion = self.e.publicar(
+            'Taller con dos plazas', 'Aula ficticia',
+            '2026-11-28T12:00', '2026-11-28T13:00', 2, 'organizador',
+        )
+        primera = self.e.inscribir('P01', sesion)
+        segunda = self.e.inscribir('P02', sesion)
+        self.assertEqual(self.e.acceso(primera['codigo'], 'organizador'), 'registrado')
+        self.assertEqual(self.e.acceso(primera['codigo'], 'organizador'), 'ya registrado')
+        self.assertEqual(self.e.acceso(segunda['codigo'], 'organizador'), 'registrado')
+        panel = next(fila for fila in self.e.panel('organizador') if fila['id'] == sesion)
+        self.assertEqual(panel['asistencia'], 1)
+
     def test_integracion_y_encuesta(self):
         a=self.e.inscribir('P01',self.s); b=self.e.inscribir('P02',self.s)
         self.assertIsNone(b['codigo'])
