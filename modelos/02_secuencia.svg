@@ -1,0 +1,47 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="2400" height="1550" viewBox="0 0 2400 1550"><rect width="2400" height="1550" fill="white"/>
+<text x="70" y="81" font-family="Arial" font-size="46" font-weight="bold" fill="#13283a">Secuencia de inscripción con caminos alternativos</text>
+<rect x="70" y="125" width="300" height="90" fill="#f4f7f9" stroke="#273b4b" stroke-width="4"/>
+<text x="88" y="171" font-family="Arial" font-size="32" font-weight="bold" fill="#13283a">Participante</text>
+<polyline points="220,215 220,1420" fill="none" stroke="#273b4b" stroke-width="4" stroke-dasharray="11 9"/>
+<rect x="670" y="125" width="300" height="90" fill="#f4f7f9" stroke="#273b4b" stroke-width="4"/>
+<text x="688" y="171" font-family="Arial" font-size="32" font-weight="bold" fill="#13283a">Interfaz Tkinter</text>
+<polyline points="820,215 820,1420" fill="none" stroke="#273b4b" stroke-width="4" stroke-dasharray="11 9"/>
+<rect x="1280" y="125" width="300" height="90" fill="#f4f7f9" stroke="#273b4b" stroke-width="4"/>
+<text x="1298" y="171" font-family="Arial" font-size="32" font-weight="bold" fill="#13283a">EventoVivo</text>
+<polyline points="1430,215 1430,1420" fill="none" stroke="#273b4b" stroke-width="4" stroke-dasharray="11 9"/>
+<rect x="1970" y="125" width="300" height="90" fill="#f4f7f9" stroke="#273b4b" stroke-width="4"/>
+<text x="1988" y="171" font-family="Arial" font-size="32" font-weight="bold" fill="#13283a">SQLite</text>
+<polyline points="2120,215 2120,1420" fill="none" stroke="#273b4b" stroke-width="4" stroke-dasharray="11 9"/>
+<polyline points="220,290 820,290" fill="none" stroke="#273b4b" stroke-width="4"/>
+<polygon points="801.9910579529464,298.6993106822246 820,290 801.9910579529464,281.3006893177754" fill="#273b4b"/>
+<text x="330" y="270" font-family="Arial" font-size="30" font-weight="normal" fill="#13283a">solicitar plaza</text>
+<polyline points="820,375 1430,375" fill="none" stroke="#273b4b" stroke-width="4"/>
+<polygon points="1411.9910579529464,383.6993106822246 1430,375 1411.9910579529464,366.3006893177754" fill="#273b4b"/>
+<text x="890" y="353" font-family="Arial" font-size="28" font-weight="normal" fill="#13283a">inscribir(usuario, sesión)</text>
+<polyline points="1430,460 2120,460" fill="none" stroke="#273b4b" stroke-width="4"/>
+<polygon points="2101.9910579529464,468.6993106822246 2120,460 2101.9910579529464,451.3006893177754" fill="#273b4b"/>
+<text x="1490" y="438" font-family="Arial" font-size="28" font-weight="normal" fill="#13283a">BEGIN IMMEDIATE y validar</text>
+<rect x="670" y="530" width="1630" height="840" fill="none" stroke="#273b4b" stroke-width="4"/>
+<text x="690" y="580" font-family="Arial" font-size="30" font-weight="bold" fill="#13283a">alt</text>
+<text x="740" y="650" font-family="Arial" font-size="30" font-weight="bold" fill="#13283a">[inválida: duplicado o choque]</text>
+<polyline points="1430,710 820,710" fill="none" stroke="#273b4b" stroke-width="4" stroke-dasharray="11 9"/>
+<polyline points="838.0089420470536,701.3006893177754 820,710 838.0089420470536,718.6993106822246" fill="none" stroke="#273b4b" stroke-width="4"/>
+<text x="880" y="683" font-family="Arial" font-size="28" font-weight="normal" fill="#13283a">error explicable, sin crear inscripción</text>
+<polyline points="670,780 2300,780" fill="none" stroke="#273b4b" stroke-width="4" stroke-dasharray="11 9"/>
+<text x="740" y="835" font-family="Arial" font-size="30" font-weight="bold" fill="#13283a">[válida y con plaza]</text>
+<polyline points="1430,910 2120,910" fill="none" stroke="#273b4b" stroke-width="4"/>
+<polygon points="2101.9910579529464,918.6993106822246 2120,910 2101.9910579529464,901.3006893177754" fill="#273b4b"/>
+<text x="1490" y="883" font-family="Arial" font-size="28" font-weight="normal" fill="#13283a">INSERT confirmada y COMMIT</text>
+<polyline points="1430,1000 820,1000" fill="none" stroke="#273b4b" stroke-width="4" stroke-dasharray="11 9"/>
+<polyline points="838.0089420470536,991.3006893177754 820,1000 838.0089420470536,1008.6993106822246" fill="none" stroke="#273b4b" stroke-width="4"/>
+<text x="890" y="973" font-family="Arial" font-size="28" font-weight="normal" fill="#13283a">confirmación y credencial</text>
+<polyline points="670,1070 2300,1070" fill="none" stroke="#273b4b" stroke-width="4" stroke-dasharray="11 9"/>
+<text x="740" y="1125" font-family="Arial" font-size="30" font-weight="bold" fill="#13283a">[válida y sin plaza]</text>
+<polyline points="1430,1200 2120,1200" fill="none" stroke="#273b4b" stroke-width="4"/>
+<polygon points="2101.9910579529464,1208.6993106822247 2120,1200 2101.9910579529464,1191.3006893177753" fill="#273b4b"/>
+<text x="1490" y="1173" font-family="Arial" font-size="28" font-weight="normal" fill="#13283a">INSERT espera y COMMIT</text>
+<polyline points="1430,1300 820,1300" fill="none" stroke="#273b4b" stroke-width="4" stroke-dasharray="11 9"/>
+<polyline points="838.0089420470536,1291.3006893177753 820,1300 838.0089420470536,1308.6993106822247" fill="none" stroke="#273b4b" stroke-width="4"/>
+<text x="890" y="1273" font-family="Arial" font-size="28" font-weight="normal" fill="#13283a">espera, sin credencial</text>
+<text x="80" y="1489" font-family="Arial" font-size="29" font-weight="normal" fill="#13283a">Cada alternativa excluye a las otras. Un error de SQL provoca rollback.</text>
+</svg>

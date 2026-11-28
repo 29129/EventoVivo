@@ -1,0 +1,30 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="2400" height="1150" viewBox="0 0 2400 1150"><rect width="2400" height="1150" fill="white"/>
+<text x="70" y="81" font-family="Arial" font-size="46" font-weight="bold" fill="#13283a">Componentes de la aplicación local</text>
+<rect x="120" y="240" width="600" height="450" fill="#f4f7f9" stroke="#273b4b" stroke-width="4"/>
+<text x="138" y="286" font-family="Arial" font-size="32" font-weight="bold" fill="#13283a">Interfaz Tkinter</text>
+<polyline points="120,304 720,304" fill="none" stroke="#273b4b" stroke-width="4"/>
+<text x="138" y="350" font-family="Arial" font-size="28" font-weight="normal" fill="#13283a">app.py</text>
+<text x="138" y="386" font-family="Arial" font-size="28" font-weight="normal" fill="#13283a">Agenda y mis inscripciones</text>
+<text x="138" y="422" font-family="Arial" font-size="28" font-weight="normal" fill="#13283a">Panel y formularios</text>
+<text x="138" y="458" font-family="Arial" font-size="28" font-weight="normal" fill="#13283a">Mensajes de estado y error</text>
+<rect x="970" y="240" width="650" height="450" fill="#f4f7f9" stroke="#273b4b" stroke-width="4"/>
+<text x="988" y="286" font-family="Arial" font-size="32" font-weight="bold" fill="#13283a">Servicio EventoVivo</text>
+<polyline points="970,304 1620,304" fill="none" stroke="#273b4b" stroke-width="4"/>
+<text x="988" y="350" font-family="Arial" font-size="28" font-weight="normal" fill="#13283a">eventovivo.py</text>
+<text x="988" y="386" font-family="Arial" font-size="28" font-weight="normal" fill="#13283a">inscribir y cancelar</text>
+<text x="988" y="422" font-family="Arial" font-size="28" font-weight="normal" fill="#13283a">acceso y aforo</text>
+<text x="988" y="458" font-family="Arial" font-size="28" font-weight="normal" fill="#13283a">panel y valorar</text>
+<rect x="1850" y="320" width="450" height="280" fill="#f4f7f9" stroke="#273b4b" stroke-width="4"/>
+<text x="1868" y="366" font-family="Arial" font-size="32" font-weight="bold" fill="#13283a">Persistencia</text>
+<polyline points="1850,384 2300,384" fill="none" stroke="#273b4b" stroke-width="4"/>
+<text x="1868" y="430" font-family="Arial" font-size="28" font-weight="normal" fill="#13283a">connect()</text>
+<text x="1868" y="466" font-family="Arial" font-size="28" font-weight="normal" fill="#13283a">Transacción y rollback</text>
+<text x="1868" y="502" font-family="Arial" font-size="28" font-weight="normal" fill="#13283a">SQLite y restricciones</text>
+<polyline points="720,450 970,450" fill="none" stroke="#273b4b" stroke-width="4"/>
+<polygon points="951.9910579529464,458.6993106822246 970,450 951.9910579529464,441.3006893177754" fill="#273b4b"/>
+<polyline points="1620,450 1850,450" fill="none" stroke="#273b4b" stroke-width="4"/>
+<polygon points="1831.9910579529464,458.6993106822246 1850,450 1831.9910579529464,441.3006893177754" fill="#273b4b"/>
+<text x="120" y="890" font-family="Arial" font-size="30" font-weight="normal" fill="#13283a">Interfaces: llamadas a métodos Python con datos ficticios y rol de demostración.</text>
+<text x="120" y="928" font-family="Arial" font-size="30" font-weight="normal" fill="#13283a">La capa de datos es una responsabilidad del módulo, no un servicio de red independiente.</text>
+<text x="120" y="966" font-family="Arial" font-size="30" font-weight="normal" fill="#13283a">Vista focalizada: acceso(codigo, rol) consulta inscripción e inserta una asistencia como máximo.</text>
+</svg>

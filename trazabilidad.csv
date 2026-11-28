@@ -1,0 +1,9 @@
+﻿historia_criterio,modelo,implementacion,prueba,resultado
+HU01 CA1,Sesion y agenda,eventovivo.py agenda; app.py pestaña Agenda,test_estado_vacio / revisión de campos,Vacío aprobado; contenido disponible para revisión de interfaz
+HU02 CA2,Inscripcion y transacción,eventovivo.py inscribir,test_ultima_plaza_concurrente,Aprobada: una confirmada y una en espera
+HU03 CA1,Estado espera y orden,inscribir y mis_inscripciones,test_posicion_espera,Aprobada: posición 2 para P03
+HU04 CA2,Cancelación y promoción,cancelar,test_promocion_idempotente,"Aprobada: una promoción, sin segunda promoción"
+HU05 CA2,Acceso único,acceso y tabla accesos,test_acceso_idempotente,Aprobada: una sola asistencia
+HU08 CA1,Panel de sesión,panel,test_integracion_y_encuesta,"Aprobada: confirmados, espera y asistencia separados"
+HU09 CA1,Valoracion 1 a 5,valorar y tabla valoraciones,test_integracion_y_encuesta,"Aprobada: una respuesta, media 5"
+HU07 CA1,Cambio CR01,aforo y tabla cambios,test_aforo_rechazado_conserva_datos,Aprobada: rechazo sin alterar aforo

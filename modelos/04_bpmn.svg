@@ -1,0 +1,68 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="2400" height="1450" viewBox="0 0 2400 1450"><rect width="2400" height="1450" fill="white"/>
+<text x="70" y="81" font-family="Arial" font-size="46" font-weight="bold" fill="#13283a">Proceso BPMN de solicitud de plaza</text>
+<rect x="40" y="140" width="2310" height="330" fill="none" stroke="#273b4b" stroke-width="4"/>
+<text x="65" y="196" font-family="Arial" font-size="31" font-weight="bold" fill="#13283a">Participante</text>
+<rect x="40" y="540" width="2310" height="720" fill="none" stroke="#273b4b" stroke-width="4"/>
+<text x="65" y="596" font-family="Arial" font-size="31" font-weight="bold" fill="#13283a">EventoVivo</text>
+<circle cx="150" cy="340" r="30" fill="white" stroke="#273b4b" stroke-width="4"/>
+<rect x="300" y="275" width="420" height="120" fill="#f4f7f9" stroke="#273b4b" stroke-width="4"/>
+<text x="318" y="321" font-family="Arial" font-size="32" font-weight="bold" fill="#13283a">Enviar solicitud</text>
+<rect x="1670" y="275" width="420" height="120" fill="#f4f7f9" stroke="#273b4b" stroke-width="4"/>
+<text x="1688" y="321" font-family="Arial" font-size="32" font-weight="bold" fill="#13283a">Recibir resultado</text>
+<circle cx="2230" cy="335" r="30" fill="white" stroke="#273b4b" stroke-width="9"/>
+<polyline points="180,340 300,340" fill="none" stroke="#273b4b" stroke-width="4"/>
+<polygon points="281.99105795294645,348.6993106822246 300,340 281.99105795294645,331.3006893177754" fill="#273b4b"/>
+<polyline points="720,335 1670,335" fill="none" stroke="#273b4b" stroke-width="4"/>
+<polygon points="1651.9910579529464,343.6993106822246 1670,335 1651.9910579529464,326.3006893177754" fill="#273b4b"/>
+<polyline points="2090,335 2200,335" fill="none" stroke="#273b4b" stroke-width="4"/>
+<polygon points="2181.9910579529464,343.6993106822246 2200,335 2181.9910579529464,326.3006893177754" fill="#273b4b"/>
+<circle cx="420" cy="690" r="30" fill="white" stroke="#273b4b" stroke-width="4"/>
+<rect x="570" y="625" width="380" height="120" fill="#f4f7f9" stroke="#273b4b" stroke-width="4"/>
+<text x="588" y="671" font-family="Arial" font-size="32" font-weight="bold" fill="#13283a">Validar solicitud</text>
+<polygon points="1120,625 1185,690 1120,755 1055,690 1120,625" fill="white" stroke="#273b4b" stroke-width="4"/>
+<polyline points="450,690 570,690" fill="none" stroke="#273b4b" stroke-width="4"/>
+<polygon points="551.9910579529464,698.6993106822246 570,690 551.9910579529464,681.3006893177754" fill="#273b4b"/>
+<polyline points="950,690 1055,690" fill="none" stroke="#273b4b" stroke-width="4"/>
+<polygon points="1036.9910579529464,698.6993106822246 1055,690 1036.9910579529464,681.3006893177754" fill="#273b4b"/>
+<text x="1040" y="608" font-family="Arial" font-size="28" font-weight="normal" fill="#13283a">¿Válida?</text>
+<rect x="1330" y="600" width="400" height="120" fill="#f4f7f9" stroke="#273b4b" stroke-width="4"/>
+<text x="1348" y="646" font-family="Arial" font-size="32" font-weight="bold" fill="#13283a">Comunicar rechazo</text>
+<polyline points="1185,690 1250,690 1250,660 1330,660" fill="none" stroke="#273b4b" stroke-width="4"/>
+<polygon points="1311.9910579529464,668.6993106822246 1330,660 1311.9910579529464,651.3006893177754" fill="#273b4b"/>
+<text x="1200" y="646" font-family="Arial" font-size="26" font-weight="normal" fill="#13283a">No</text>
+<polygon points="1120,935 1185,1000 1120,1065 1055,1000 1120,935" fill="white" stroke="#273b4b" stroke-width="4"/>
+<polyline points="1120,755 1120,935" fill="none" stroke="#273b4b" stroke-width="4"/>
+<polygon points="1111.3006893177753,916.9910579529464 1120,935 1128.6993106822247,916.9910579529464" fill="#273b4b"/>
+<text x="1140" y="846" font-family="Arial" font-size="26" font-weight="normal" fill="#13283a">Sí</text>
+<text x="910" y="1118" font-family="Arial" font-size="28" font-weight="normal" fill="#13283a">¿Hay plaza?</text>
+<rect x="1370" y="850" width="420" height="120" fill="#f4f7f9" stroke="#273b4b" stroke-width="4"/>
+<text x="1388" y="896" font-family="Arial" font-size="32" font-weight="bold" fill="#13283a">Confirmar plaza</text>
+<rect x="1370" y="1100" width="420" height="120" fill="#f4f7f9" stroke="#273b4b" stroke-width="4"/>
+<text x="1388" y="1146" font-family="Arial" font-size="32" font-weight="bold" fill="#13283a">Registrar espera</text>
+<polyline points="1185,1000 1270,1000 1270,910 1370,910" fill="none" stroke="#273b4b" stroke-width="4"/>
+<polygon points="1351.9910579529464,918.6993106822246 1370,910 1351.9910579529464,901.3006893177754" fill="#273b4b"/>
+<text x="1250" y="876" font-family="Arial" font-size="26" font-weight="normal" fill="#13283a">Sí</text>
+<polyline points="1120,1065 1120,1160 1370,1160" fill="none" stroke="#273b4b" stroke-width="4"/>
+<polygon points="1351.9910579529464,1168.6993106822247 1370,1160 1351.9910579529464,1151.3006893177753" fill="#273b4b"/>
+<text x="1190" y="1126" font-family="Arial" font-size="26" font-weight="normal" fill="#13283a">No</text>
+<polygon points="2010,900 2060,950 2010,1000 1960,950 2010,900" fill="white" stroke="#273b4b" stroke-width="4"/>
+<polyline points="1730,660 2010,660 2010,900" fill="none" stroke="#273b4b" stroke-width="4"/>
+<polygon points="2001.3006893177753,881.9910579529464 2010,900 2018.6993106822247,881.9910579529464" fill="#273b4b"/>
+<polyline points="1790,910 1880,910 1880,950 1960,950" fill="none" stroke="#273b4b" stroke-width="4"/>
+<polygon points="1941.9910579529464,958.6993106822246 1960,950 1941.9910579529464,941.3006893177754" fill="#273b4b"/>
+<polyline points="1790,1160 2010,1160 2010,1000" fill="none" stroke="#273b4b" stroke-width="4"/>
+<polygon points="2018.6993106822247,1018.0089420470536 2010,1000 2001.3006893177753,1018.0089420470536" fill="#273b4b"/>
+<circle cx="2230" cy="950" r="30" fill="white" stroke="#273b4b" stroke-width="9"/>
+<polyline points="2060,950 2200,950" fill="none" stroke="#273b4b" stroke-width="4"/>
+<polygon points="2181.9910579529464,958.6993106822246 2200,950 2181.9910579529464,941.3006893177754" fill="#273b4b"/>
+<polyline points="500,395 500,500 420,500 420,660" fill="none" stroke="#273b4b" stroke-width="4" stroke-dasharray="11 9"/>
+<polyline points="411.3006893177754,641.9910579529464 420,660 428.6993106822246,641.9910579529464" fill="none" stroke="#273b4b" stroke-width="4"/>
+<circle cx="500" cy="395" r="8" fill="white" stroke="#273b4b" stroke-width="4"/>
+<text x="560" y="511" font-family="Arial" font-size="26" font-weight="normal" fill="#13283a">Solicitud</text>
+<polyline points="2230,920 2290,920 2290,500 1880,500 1880,395" fill="none" stroke="#273b4b" stroke-width="4" stroke-dasharray="11 9"/>
+<polyline points="1888.6993106822247,413.00894204705355 1880,395 1871.3006893177753,413.00894204705355" fill="none" stroke="#273b4b" stroke-width="4"/>
+<circle cx="2230" cy="920" r="8" fill="white" stroke="#273b4b" stroke-width="4"/>
+<text x="1900" y="471" font-family="Arial" font-size="26" font-weight="normal" fill="#13283a">Resultado</text>
+<text x="80" y="1348" font-family="Arial" font-size="28" font-weight="normal" fill="#13283a">Continuo: secuencia en el mismo pool. Discontinuo con punta abierta: mensaje entre pools.</text>
+<text x="80" y="1384" font-family="Arial" font-size="28" font-weight="normal" fill="#13283a">Inicio: círculo fino. Fin: círculo de borde grueso. Compuertas: decisiones exclusivas.</text>
+</svg>

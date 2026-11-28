@@ -1,0 +1,36 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="2400" height="1300" viewBox="0 0 2400 1300"><rect width="2400" height="1300" fill="white"/>
+<text x="70" y="81" font-family="Arial" font-size="46" font-weight="bold" fill="#13283a">Estados de la inscripción</text>
+<circle cx="150" cy="350" r="22" fill="#273b4b" stroke="#273b4b" stroke-width="4"/>
+<polyline points="175,350 455,350" fill="none" stroke="#273b4b" stroke-width="4"/>
+<polygon points="436.99105795294645,358.6993106822246 455,350 436.99105795294645,341.3006893177754" fill="#273b4b"/>
+<text x="180" y="313" font-family="Arial" font-size="28" font-weight="normal" fill="#13283a">solicitud válida</text>
+<polygon points="520,285 585,350 520,415 455,350 520,285" fill="white" stroke="#273b4b" stroke-width="4"/>
+<rect x="850" y="190" width="530" height="120" fill="#f4f7f9" stroke="#273b4b" stroke-width="4"/>
+<text x="868" y="236" font-family="Arial" font-size="32" font-weight="bold" fill="#13283a">Confirmada</text>
+<rect x="850" y="650" width="530" height="120" fill="#f4f7f9" stroke="#273b4b" stroke-width="4"/>
+<text x="868" y="696" font-family="Arial" font-size="32" font-weight="bold" fill="#13283a">En espera</text>
+<rect x="1760" y="650" width="480" height="120" fill="#f4f7f9" stroke="#273b4b" stroke-width="4"/>
+<text x="1778" y="696" font-family="Arial" font-size="32" font-weight="bold" fill="#13283a">Cancelada</text>
+<polyline points="585,350 710,350 710,250 850,250" fill="none" stroke="#273b4b" stroke-width="4"/>
+<polygon points="831.9910579529464,258.6993106822246 850,250 831.9910579529464,241.3006893177754" fill="#273b4b"/>
+<text x="600" y="218" font-family="Arial" font-size="28" font-weight="normal" fill="#13283a">[hay plaza]</text>
+<polyline points="520,415 520,710 850,710" fill="none" stroke="#273b4b" stroke-width="4"/>
+<polygon points="831.9910579529464,718.6993106822246 850,710 831.9910579529464,701.3006893177754" fill="#273b4b"/>
+<text x="150" y="678" font-family="Arial" font-size="28" font-weight="normal" fill="#13283a">[aforo completo]</text>
+<polyline points="1120,650 1120,310" fill="none" stroke="#273b4b" stroke-width="4"/>
+<polygon points="1128.6993106822247,328.00894204705355 1120,310 1111.3006893177753,328.00894204705355" fill="#273b4b"/>
+<text x="1160" y="448" font-family="Arial" font-size="28" font-weight="normal" fill="#13283a">liberar plaza</text>
+<text x="1160" y="484" font-family="Arial" font-size="28" font-weight="normal" fill="#13283a">[primera compatible]</text>
+<polyline points="1380,710 1760,710" fill="none" stroke="#273b4b" stroke-width="4"/>
+<polygon points="1741.9910579529464,718.6993106822246 1760,710 1741.9910579529464,701.3006893177754" fill="#273b4b"/>
+<text x="1440" y="678" font-family="Arial" font-size="28" font-weight="normal" fill="#13283a">cancelar</text>
+<polyline points="1380,250 1995,250 1995,650" fill="none" stroke="#273b4b" stroke-width="4"/>
+<polygon points="1986.3006893177753,631.9910579529464 1995,650 2003.6993106822247,631.9910579529464" fill="#273b4b"/>
+<text x="1560" y="218" font-family="Arial" font-size="28" font-weight="normal" fill="#13283a">cancelar [sin acceso]</text>
+<circle cx="2000" cy="1020" r="28" fill="white" stroke="#273b4b" stroke-width="9"/>
+<polyline points="2000,770 2000,990" fill="none" stroke="#273b4b" stroke-width="4"/>
+<polygon points="1991.3006893177753,971.9910579529464 2000,990 2008.6993106822247,971.9910579529464" fill="#273b4b"/>
+<text x="80" y="1082" font-family="Arial" font-size="32" font-weight="normal" fill="#13283a">Acceso se registra por separado y como máximo una vez.</text>
+<text x="80" y="1122" font-family="Arial" font-size="32" font-weight="normal" fill="#13283a">Repetir cancelación no cambia el estado ni promueve otra persona.</text>
+<text x="80" y="1162" font-family="Arial" font-size="32" font-weight="normal" fill="#13283a">Solicitud inválida no crea una inscripción. Cancelada no emite credencial.</text>
+</svg>

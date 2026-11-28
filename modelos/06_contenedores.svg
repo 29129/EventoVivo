@@ -1,0 +1,21 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="2400" height="1100" viewBox="0 0 2400 1100"><rect width="2400" height="1100" fill="white"/>
+<text x="70" y="81" font-family="Arial" font-size="46" font-weight="bold" fill="#13283a">Contenedores de EventoVivo en la versión local</text>
+<rect x="180" y="270" width="950" height="420" fill="#f4f7f9" stroke="#273b4b" stroke-width="4"/>
+<text x="198" y="316" font-family="Arial" font-size="32" font-weight="bold" fill="#13283a">Aplicación de escritorio</text>
+<polyline points="180,334 1130,334" fill="none" stroke="#273b4b" stroke-width="4"/>
+<text x="198" y="380" font-family="Arial" font-size="28" font-weight="normal" fill="#13283a">Python 3.12 y Tkinter</text>
+<text x="198" y="416" font-family="Arial" font-size="28" font-weight="normal" fill="#13283a">app.py: interacción y navegación</text>
+<text x="198" y="452" font-family="Arial" font-size="28" font-weight="normal" fill="#13283a">eventovivo.py: reglas y transacciones</text>
+<text x="198" y="488" font-family="Arial" font-size="28" font-weight="normal" fill="#13283a">Se ejecutan en un mismo proceso</text>
+<rect x="1550" y="330" width="660" height="300" fill="#f4f7f9" stroke="#273b4b" stroke-width="4"/>
+<text x="1568" y="376" font-family="Arial" font-size="32" font-weight="bold" fill="#13283a">Base de datos local</text>
+<polyline points="1550,394 2210,394" fill="none" stroke="#273b4b" stroke-width="4"/>
+<text x="1568" y="440" font-family="Arial" font-size="28" font-weight="normal" fill="#13283a">SQLite / demo.sqlite3</text>
+<text x="1568" y="476" font-family="Arial" font-size="28" font-weight="normal" fill="#13283a">Sesiones e inscripciones</text>
+<text x="1568" y="512" font-family="Arial" font-size="28" font-weight="normal" fill="#13283a">Accesos, valoraciones y cambios</text>
+<polyline points="1130,490 1550,490" fill="none" stroke="#273b4b" stroke-width="4"/>
+<polygon points="1531.9910579529464,498.6993106822246 1550,490 1531.9910579529464,481.3006893177754" fill="#273b4b"/>
+<text x="1190" y="441" font-family="Arial" font-size="31" font-weight="normal" fill="#13283a">SQL local</text>
+<text x="180" y="870" font-family="Arial" font-size="30" font-weight="normal" fill="#13283a">C4 contenedor: aplicación o almacén. Los módulos Python son componentes dentro de la aplicación.</text>
+<text x="180" y="908" font-family="Arial" font-size="30" font-weight="normal" fill="#13283a">La versión entregada no usa HTTP, Flask, Docker ni servicios remotos.</text>
+</svg>
