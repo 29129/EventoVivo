@@ -36,7 +36,7 @@ class Reglas(unittest.TestCase):
         self.assertEqual(self.e.acceso(primera['codigo'], 'organizador'), 'ya registrado')
         self.assertEqual(self.e.acceso(segunda['codigo'], 'organizador'), 'registrado')
         panel = next(fila for fila in self.e.panel('organizador') if fila['id'] == sesion)
-        self.assertEqual(panel['asistencia'], 1)
+        self.assertEqual(panel['asistencia'], 2)
 
     def test_integracion_y_encuesta(self):
         a=self.e.inscribir('P01',self.s); b=self.e.inscribir('P02',self.s)
